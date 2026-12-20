@@ -143,8 +143,12 @@ void UPausePanel::NativeOnInitialized()
     Label(Col,TEXT("INTRA   /   TEAM"),11,true);
     auto* Row=WidgetTree->ConstructWidget<UHorizontalBox>();
     Add(Col,Row);
-    for (FString User : {FString(TEXT("syersult")),FString(TEXT("nyestaye"))})
-        Button(Row,User,[User]{ FPlatformProcess::LaunchURL(*(TEXT("https://01.tomorrow-school.ai/intra/")+User),nullptr,nullptr); });
+    Button(Row,TEXT("syersult"),[]{
+        FPlatformProcess::LaunchURL(TEXT("https://01.tomorrow-school.ai/intra/astanahub/users/4423?event=96"),nullptr,nullptr);
+    });
+    Button(Row,TEXT("nyestaye"),[]{
+        FPlatformProcess::LaunchURL(TEXT("https://01.tomorrow-school.ai/intra/astanahub/users/4468?event=96"),nullptr,nullptr);
+    });
     Button(Col,TEXT("Quit to desktop"),[this]{ UKismetSystemLibrary::QuitGame(this,GetOwningPlayer(),EQuitPreference::Quit,false); });
 }
 void UPausePanel::OpenSettings()

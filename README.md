@@ -1,6 +1,6 @@
 # Widget Factory — Koyo Garden
 
-A first-person graphics playground for Unreal Engine 5.8.2 by [syersult](https://01.tomorrow-school.ai/intra/syersult) and [nyestaye](https://01.tomorrow-school.ai/intra/nyestaye).
+A first-person graphics playground for Unreal Engine 5.8.2 by [syersult](https://01.tomorrow-school.ai/intra/astanahub/users/4423?event=96) and [nyestaye](https://01.tomorrow-school.ai/intra/astanahub/users/4468?event=96).
 
 ## Run
 
